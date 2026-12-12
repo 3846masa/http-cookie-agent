@@ -9,18 +9,14 @@ export default defineConfig({
         test: {
           include: ['**/utils/__tests__/*.spec.ts'],
           name: 'utils',
-          pool: 'vmForks',
           root: './src',
-          setupFiles: ['disposablestack/auto'],
         },
       },
       {
         test: {
           include: ['**/http/__tests__/*.spec.ts'],
           name: 'http',
-          pool: 'vmForks',
           root: './src',
-          setupFiles: ['disposablestack/auto'],
         },
       },
       {
@@ -28,9 +24,7 @@ export default defineConfig({
           exclude: semver.gte(process.versions.node, 'v26.0.0') ? [] : ['**/global_fetch.spec.ts'],
           include: ['**/undici/__tests__/*.spec.ts'],
           name: 'undici@8',
-          pool: 'vmForks',
           root: './src',
-          setupFiles: ['disposablestack/auto'],
         },
       },
       {
@@ -47,9 +41,7 @@ export default defineConfig({
               : ['**/global_fetch.spec.ts'],
           include: ['**/undici/__tests__/*.spec.ts'],
           name: 'undici@7',
-          pool: 'vmForks',
           root: './src',
-          setupFiles: ['disposablestack/auto'],
         },
       },
       {
@@ -66,9 +58,7 @@ export default defineConfig({
               : ['**/global_fetch.spec.ts'],
           include: ['**/undici/v6/__tests__/*.spec.ts'],
           name: 'undici@6',
-          pool: 'vmForks',
           root: './src',
-          setupFiles: ['disposablestack/auto'],
         },
       },
     ],
