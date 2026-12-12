@@ -1,5 +1,11 @@
 # Changelog
 
+## [8.0.1](https://github.com/3846masa/http-cookie-agent/compare/v8.0.0...v8.0.1) (2026-12-12)
+
+### Bug Fixes
+
+* send every jar cookie that shares a name across paths ([#1745](https://github.com/3846masa/http-cookie-agent/issues/1745)) ([cd14e08](https://github.com/3846masa/http-cookie-agent/commit/cd14e084ee2983c92ec1ebb71ff37ad1bbced89d))
+
 ## [8.0.0](https://github.com/3846masa/http-cookie-agent/compare/v7.0.4...v8.0.0) (2026-05-06)
 
 ### ⚠ BREAKING CHANGES
