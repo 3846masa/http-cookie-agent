@@ -1,1 +1,1 @@
-module.exports = require('../dist/undici');
+export * from '../dist/undici/index.js';

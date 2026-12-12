@@ -3,10 +3,21 @@
     [
       "@babel/preset-env",
       {
-        "modules": "auto",
+        "modules": false,
         "targets": { "node": 22 }
       }
     ],
     ["@babel/preset-typescript"]
+  ],
+  "plugins": [
+    [
+      "babel-plugin-transform-rewrite-imports",
+      {
+        "appendExtension": ".js",
+        "replaceExtensions": {
+          "undici/lib/core/symbols": "undici/lib/core/symbols.js"
+        }
+      }
+    ]
   ]
 }
