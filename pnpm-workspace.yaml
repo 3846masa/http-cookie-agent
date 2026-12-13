@@ -1,0 +1,19 @@
+allowBuilds:
+  core-js: false
+  esbuild: true
+  unrs-resolver: true
+
+enablePrePostScripts: true
+engineStrict: true
+
+overrides:
+  conventional-changelog-conventionalcommits: $conventional-changelog-conventionalcommits
+  "urllib>undici": $undici
+
+publicHoistPattern:
+  - "*eslint*"
+  - "*prettier*"
+  - "@tsconfig/*"
+
+savePrefix: ""
+shellEmulator: true
