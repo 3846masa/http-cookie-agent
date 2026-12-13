@@ -1,1 +1,1 @@
-module.exports = require('../dist/http');
+export * from '../dist/http/index.js';

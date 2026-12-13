@@ -1,5 +1,21 @@
 # MIGRATION GUIDES
 
+## Migration guide from v8.x.x to v9.0.0
+
+- [http-cookie-agent is now an ES Module.](#http-cookie-agent-is-now-an-es-module)
+
+### http-cookie-agent is now an ES Module.
+
+`http-cookie-agent` is now published as an ES Module only.
+Use `import` instead of `require`.
+
+```diff
+- const { HttpCookieAgent } = require('http-cookie-agent/http');
++ import { HttpCookieAgent } from 'http-cookie-agent/http';
+```
+
+On Node.js v22.12.0 or later, `require()` of the package still works through Node.js' `require(esm)` support.
+
 ## Migration guide from v6.x.x to v7.0.0
 
 - [Node.js v18 is no longer supported.](#nodejs-v18-is-no-longer-supported)

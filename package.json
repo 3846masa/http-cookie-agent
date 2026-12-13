@@ -28,6 +28,7 @@
   "funding": "https://github.com/sponsors/3846masa",
   "license": "MIT",
   "author": "3846masa <3846masahiro+git@gmail.com>",
+  "type": "module",
   "exports": {
     "./http": "./http/index.js",
     "./undici": "./undici/index.js",
@@ -71,6 +72,7 @@
     "@types/superagent": "8.1.11",
     "agentkeepalive": "4.6.0",
     "axios": "1.21.1",
+    "babel-plugin-transform-rewrite-imports": "1.5.4",
     "conventional-changelog-conventionalcommits": "9.3.1",
     "got": "15.1.0",
     "http-proxy-agent": "9.1.0",
