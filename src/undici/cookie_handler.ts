@@ -11,12 +11,7 @@ import { saveCookiesFromHeader } from '../utils/save_cookies_from_header';
 import { validateCookieOptions } from '../utils/validate_cookie_options';
 
 type UndiciV7HandlerMethods =
-  | 'onRequestStart'
-  | 'onRequestUpgrade'
-  | 'onResponseStart'
-  | 'onResponseData'
-  | 'onResponseEnd'
-  | 'onResponseError';
+  'onRequestStart' | 'onRequestUpgrade' | 'onResponseStart' | 'onResponseData' | 'onResponseEnd' | 'onResponseError';
 
 const kRequestUrl = Symbol('requestUrl');
 const kCookieOptions = Symbol('cookieOptions');

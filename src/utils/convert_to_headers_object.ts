@@ -8,11 +8,7 @@ function isIterable(value: unknown): value is Iterable<unknown> {
 
 function convertToHeadersObject(
   _headers:
-    | OutgoingHttpHeaders
-    | (string | Buffer)[]
-    | Iterable<[string, string | string[] | undefined]>
-    | null
-    | undefined,
+    OutgoingHttpHeaders | (string | Buffer)[] | Iterable<[string, string | string[] | undefined]> | null | undefined,
 ): OutgoingHttpHeaders {
   const headers: OutgoingHttpHeaders = {};
 
