@@ -7,7 +7,6 @@ enablePrePostScripts: true
 engineStrict: true
 
 overrides:
-  conventional-changelog-conventionalcommits: $conventional-changelog-conventionalcommits
   "urllib>undici": $undici
 
 publicHoistPattern:
