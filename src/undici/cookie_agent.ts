@@ -13,9 +13,8 @@ class CookieAgent extends Agent {
     super({ ...agentOpts });
 
     if (cookieOpts != null) {
-      return this.compose(createCookieInterceptor(cookieOpts)) as this;
-    } else {
-      return this;
+      const dispatcher = this.compose(createCookieInterceptor(cookieOpts));
+      this.dispatch = dispatcher.dispatch.bind(dispatcher);
     }
   }
 }

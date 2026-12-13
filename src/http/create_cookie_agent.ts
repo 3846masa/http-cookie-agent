@@ -33,13 +33,15 @@ const kReimplicitHeader = Symbol('reimplicitHeader');
 const kRecreateFirstChunk = Symbol('recreateFirstChunk');
 const kOverrideRequest = Symbol('overrideRequest');
 
+type WithCookieAgentOptions<T> = T extends http.AgentOptions ? T & CookieAgentOptions : T;
+type CookieAgentConstructorParams<Params extends unknown[]> = {
+  [Index in keyof Params]: WithCookieAgentOptions<Params[Index]>;
+};
+
 export function createCookieAgent<BaseAgent extends http.Agent = http.Agent, Params extends unknown[] = unknown[]>(
   BaseAgentClass: new (...params: Params) => BaseAgent,
-) {
-  type WithCookieAgentOptions<T> = T extends http.AgentOptions ? T & CookieAgentOptions : T;
-  type ConstructorParams = {
-    [Index in keyof Params]: WithCookieAgentOptions<Params[Index]>;
-  };
+): new (...params: CookieAgentConstructorParams<Params>) => BaseAgent {
+  type ConstructorParams = CookieAgentConstructorParams<Params>;
 
   // @ts-expect-error -- BaseAgentClass is type definition.
   class CookieAgent extends BaseAgentClass {
@@ -151,5 +153,5 @@ export function createCookieAgent<BaseAgent extends http.Agent = http.Agent, Par
     }
   }
 
-  return CookieAgent;
+  return CookieAgent as unknown as new (...params: CookieAgentConstructorParams<Params>) => BaseAgent;
 }

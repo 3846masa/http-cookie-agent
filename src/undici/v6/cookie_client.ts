@@ -11,12 +11,14 @@ import { CookieHandler } from './cookie_handler';
 
 const kCookieOptions = Symbol('cookieOptions');
 
+type CookieClientOptions<BaseClientOptions> = BaseClientOptions & {
+  cookies?: CookieOptions | undefined;
+};
+
 function createCookieClient<BaseClient extends Client = Client, BaseClientOptions = Client.Options>(
   BaseClientClass: new (origin: string | URL, options: BaseClientOptions) => BaseClient,
-) {
-  type CookieClientOptions = BaseClientOptions & {
-    cookies?: CookieOptions | undefined;
-  };
+): new (origin: string | URL, options?: CookieClientOptions<BaseClientOptions>) => BaseClient {
+  type ResolvedCookieClientOptions = CookieClientOptions<BaseClientOptions>;
 
   // @ts-expect-error -- BaseClientClass is type definition.
   class CookieClient extends BaseClientClass {
@@ -24,7 +26,7 @@ function createCookieClient<BaseClient extends Client = Client, BaseClientOption
 
     constructor(
       url: string | URL,
-      { cookies: cookieOpts, ...options }: CookieClientOptions = {} as CookieClientOptions,
+      { cookies: cookieOpts, ...options }: ResolvedCookieClientOptions = {} as ResolvedCookieClientOptions,
     ) {
       super(url, options as BaseClientOptions);
 
@@ -70,7 +72,10 @@ function createCookieClient<BaseClient extends Client = Client, BaseClientOption
     }
   }
 
-  return CookieClient;
+  return CookieClient as unknown as new (
+    origin: string | URL,
+    options?: CookieClientOptions<BaseClientOptions>,
+  ) => BaseClient;
 }
 
 const CookieClient = createCookieClient(Client);
