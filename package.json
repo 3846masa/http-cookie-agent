@@ -103,11 +103,5 @@
   "packageManager": "pnpm@12.29.0",
   "engines": {
     "node": ">=22.0.0"
-  },
-  "pnpm": {
-    "overrides": {
-      "conventional-changelog-conventionalcommits": "$conventional-changelog-conventionalcommits",
-      "urllib>undici": "$undici"
-    }
   }
 }

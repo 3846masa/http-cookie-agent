@@ -181,6 +181,10 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
+overrides:
+  conventional-changelog-conventionalcommits: 9.3.1
+  urllib>undici: 8.14.1
+
 importers:
 
   .:
@@ -6616,7 +6620,7 @@ snapshots:
       mime-types: 2.1.35
       qs: 6.17.1
       type-fest: 4.41.0
-      undici: 7.30.2
+      undici: 8.14.1
       ylru: 2.0.0
 
   util-deprecate@1.0.2: {}
