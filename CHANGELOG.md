@@ -1,5 +1,15 @@
 # Changelog
 
+## [9.0.0](https://github.com/3846masa/http-cookie-agent/compare/v8.0.1...v9.0.0) (2026-12-13)
+
+### ⚠ BREAKING CHANGES
+
+* http-cookie-agent is now an ES Module only. Use `import` instead of `require` (or use `require` on Node.js >= 22.12.0).
+
+### Features
+
+* ship as an ESM package ([#1746](https://github.com/3846masa/http-cookie-agent/issues/1746)), closes [#1627](https://github.com/3846masa/http-cookie-agent/issues/1627)
+
 ## [8.0.1](https://github.com/3846masa/http-cookie-agent/compare/v8.0.0...v8.0.1) (2026-12-12)
 
 ### Bug Fixes
