@@ -277,8 +277,8 @@ importers:
         specifier: npm:undici@6.29.2
         version: undici@6.29.2
       undici__v7:
-        specifier: npm:undici@7.30.2
-        version: undici@7.30.2
+        specifier: npm:undici@7.30.5
+        version: undici@7.30.5
       urllib:
         specifier: 4.9.0
         version: 4.9.0
@@ -3297,6 +3297,10 @@ packages:
 
   undici@7.30.2:
     resolution: {integrity: sha512-mLyPQnHwUxaM/rideoK/+KL8DaAJLRl4aBCfmX444aCSLnIaomqPLtNRe2jdCYcsk5wZzXrDIQC8ZeYNRAYyIA==}
+    engines: {node: '>=20.18.1'}
+
+  undici@7.30.5:
+    resolution: {integrity: sha512-i3Q7zyqV+qOwVSWUtILr0mXTQt0oUevFobbyCKiQ2MZKgYufbel4+RtdTcfvFt89g0kIaLkTzuYsNZNrUNnwHA==}
     engines: {node: '>=20.18.1'}
 
   undici@8.14.1:
@@ -6441,6 +6445,8 @@ snapshots:
   undici@6.29.2: {}
 
   undici@7.30.2: {}
+
+  undici@7.30.5: {}
 
   undici@8.14.1: {}
 
