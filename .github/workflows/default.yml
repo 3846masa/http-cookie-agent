@@ -3,6 +3,7 @@ on:
     branches:
       - main
       - develop
+      - hotfix/**
   pull_request: {}
 jobs:
   lint:
@@ -61,7 +62,7 @@ jobs:
             if (!passed) process.exit(1);
   release:
     name: Release
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/heads/hotfix/')
     needs:
       - passed
     runs-on: ubuntu-latest
