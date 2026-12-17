@@ -1,5 +1,11 @@
 # Changelog
 
+## [8.0.2](https://github.com/3846masa/http-cookie-agent/compare/v8.0.1...v8.0.2) (2026-12-17)
+
+### Bug Fixes
+
+* build the v8 line as CommonJS ([#1751](https://github.com/3846masa/http-cookie-agent/issues/1751)) ([e4fcce0](https://github.com/3846masa/http-cookie-agent/commit/e4fcce01f0485975920f62999dc7069f57bd3efe)), closes [#1750](https://github.com/3846masa/http-cookie-agent/issues/1750)
+
 ## [8.0.1](https://github.com/3846masa/http-cookie-agent/compare/v8.0.0...v8.0.1) (2026-12-12)
 
 ### Bug Fixes
