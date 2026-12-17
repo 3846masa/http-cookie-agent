@@ -3,7 +3,7 @@
     [
       "@babel/preset-env",
       {
-        "modules": "auto",
+        "modules": "commonjs",
         "targets": { "node": 22 }
       }
     ],
