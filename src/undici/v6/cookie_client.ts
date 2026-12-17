@@ -70,7 +70,7 @@ function createCookieClient<BaseClient extends Client = Client, BaseClientOption
     }
   }
 
-  return CookieClient;
+  return CookieClient as unknown as new (url: string | URL, options?: CookieClientOptions) => BaseClient;
 }
 
 const CookieClient = createCookieClient(Client);

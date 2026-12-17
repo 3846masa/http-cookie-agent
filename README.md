@@ -273,9 +273,7 @@ import { CookieJar } from 'tough-cookie';
 import { cookie } from 'http-cookie-agent/undici';
 
 const jar = new CookieJar();
-const agent = new ProxyAgent({
-  /* ... */
-}).compose(cookie({ jar }));
+const agent = new ProxyAgent({/* ... */}).compose(cookie({ jar }));
 
 await fetch('https://example.com', { dispatcher: agent });
 ```
