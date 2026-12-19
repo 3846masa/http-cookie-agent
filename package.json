@@ -73,7 +73,7 @@
     "agentkeepalive": "4.6.0",
     "axios": "1.21.1",
     "babel-plugin-transform-rewrite-imports": "1.5.4",
-    "got": "16.3.0",
+    "got": "16.3.2",
     "http-proxy-agent": "9.1.0",
     "needle": "3.5.0",
     "node-fetch": "3.3.2",
