@@ -79,7 +79,7 @@
     "node-fetch": "3.3.2",
     "proxy": "4.1.0",
     "release-it": "21.2.0",
-    "rimraf": "6.1.4",
+    "rimraf": "6.1.5",
     "semver": "7.8.6",
     "superagent": "10.4.2",
     "tough-cookie": "6.0.2",
