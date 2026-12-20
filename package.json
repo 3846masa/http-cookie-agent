@@ -87,7 +87,7 @@
     "undici": "8.14.1",
     "undici__v6": "npm:undici@6.29.2",
     "undici__v7": "npm:undici@7.30.5",
-    "urllib": "4.9.0",
+    "urllib": "4.9.2",
     "vitest": "5.1.2"
   },
   "peerDependencies": {
