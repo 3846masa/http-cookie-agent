@@ -60,7 +60,7 @@
   "devDependencies": {
     "@3846masa/configs": "github:3846masa/configs#c0a3c4e0380764d2d75984303af0b86e81c5bde0",
     "@babel/cli": "8.1.8",
-    "@babel/core": "8.1.8",
+    "@babel/core": "8.1.9",
     "@babel/preset-env": "8.1.5",
     "@babel/preset-typescript": "8.1.8",
     "@hapi/wreck": "18.1.3",
