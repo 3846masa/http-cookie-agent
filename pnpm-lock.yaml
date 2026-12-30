@@ -250,8 +250,8 @@ importers:
         specifier: 3.3.2
         version: 3.3.2
       proxy:
-        specifier: 4.1.0
-        version: 4.1.0(supports-color@8.1.1)
+        specifier: 4.1.1
+        version: 4.1.1(supports-color@8.1.1)
       release-it:
         specifier: 21.3.0
         version: 21.3.0(@types/node@22.19.17)(supports-color@8.1.1)
@@ -3121,8 +3121,8 @@ packages:
     resolution: {integrity: sha512-cJ+oHTW1VAEa8cJslgmUZrc+sjRKgAKl3Zyse6+PV38hZe/V6Z14TbCuXcan9F9ghlz4QrFr2c92TNF82UkYHA==}
     engines: {node: '>=10'}
 
-  proxy@4.1.0:
-    resolution: {integrity: sha512-X3gqRNkp5dLWQolWksIfFSltI0ls8oQ01+tckxnPoz3bQ5+OUsdE7bwX/i/Q3TDEG4gx2PQjc3D07dIx90CQdg==}
+  proxy@4.1.1:
+    resolution: {integrity: sha512-D7mWWWaleW9xhw8ideeNGt3QXV/6ieNHpBB/uRh9HHueZ31v1z4/KEK7kMWVOll03wEylfN5LZG3Pbjv/2HJzQ==}
     engines: {node: '>= 20'}
     hasBin: true
 
@@ -6289,7 +6289,7 @@ snapshots:
 
   proxy-from-env@2.1.0: {}
 
-  proxy@4.1.0(supports-color@8.1.1):
+  proxy@4.1.1(supports-color@8.1.1):
     dependencies:
       args: 5.0.3
       debug: 4.4.3(supports-color@8.1.1)
