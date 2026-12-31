@@ -193,8 +193,8 @@ importers:
         version: 9.0.0
     devDependencies:
       '@3846masa/configs':
-        specifier: github:3846masa/configs#f1d2ed9950a59059a7ac8d639ac0e5a128beee1e
-        version: https://codeload.github.com/3846masa/configs/tar.gz/f1d2ed9950a59059a7ac8d639ac0e5a128beee1e(@typescript-eslint/parser@8.77.0(@typescript/typescript6@6.0.2)(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.1.2))(jiti@2.7.0)(supports-color@8.1.1)
+        specifier: github:3846masa/configs#3f1e88a381f22d3effdd7e6630c445abe3553879
+        version: https://codeload.github.com/3846masa/configs/tar.gz/3f1e88a381f22d3effdd7e6630c445abe3553879(@typescript-eslint/parser@8.77.0(@typescript/typescript6@6.0.2)(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.1.2))(jiti@2.7.0)(supports-color@8.1.1)
       '@babel/cli':
         specifier: 8.1.8
         version: 8.1.8(@babel/core@8.1.9)
@@ -292,9 +292,9 @@ packages:
     resolution: {integrity: sha512-qGaZ4bUZJuWc+YzndcaeOudFmHu4plOcjQGdod/8gafcZY+9oHkrsZNmA1tWrEpQwJV9AJ4QkYgfpreZp9W/Hg==}
     engines: {node: ^20.18.0 || ^22.12.0 || >=23.3.0}
 
-  '@3846masa/configs@https://codeload.github.com/3846masa/configs/tar.gz/f1d2ed9950a59059a7ac8d639ac0e5a128beee1e':
-    resolution: {gitHosted: true, integrity: sha512-d5eNwbwSOftJNU8yhhrOb7Ml2tcpWWuVwlJPXpWDDkw5rcIyabn5sQ5MWI88FLI7z/8xXQWXDZDsfmTi/DBIeQ==, tarball: https://codeload.github.com/3846masa/configs/tar.gz/f1d2ed9950a59059a7ac8d639ac0e5a128beee1e}
-    version: 1.0.979
+  '@3846masa/configs@https://codeload.github.com/3846masa/configs/tar.gz/3f1e88a381f22d3effdd7e6630c445abe3553879':
+    resolution: {gitHosted: true, integrity: sha512-G6Dfg3Ay63DtRkXLoCRaHFSKyfH18dM1VvJm+aryf3rQNyXADr5V2oRk7gtUP47vXuCG/34apGUReymPXJvEVQ==, tarball: https://codeload.github.com/3846masa/configs/tar.gz/3f1e88a381f22d3effdd7e6630c445abe3553879}
+    version: 1.0.980
 
   '@babel/cli@8.1.8':
     resolution: {integrity: sha512-7B602GnJ8BEckiKy4/IupM5yF5SCaC7lxHTnNaQhlATV0t1NnBp3grijbona7VUihWJzhxMgnZbYSgYkHdEyXg==}
@@ -3628,7 +3628,7 @@ snapshots:
       supports-color: 8.1.1
       type-fest: 4.41.0
 
-  '@3846masa/configs@https://codeload.github.com/3846masa/configs/tar.gz/f1d2ed9950a59059a7ac8d639ac0e5a128beee1e(@typescript-eslint/parser@8.77.0(@typescript/typescript6@6.0.2)(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.1.2))(jiti@2.7.0)(supports-color@8.1.1)':
+  '@3846masa/configs@https://codeload.github.com/3846masa/configs/tar.gz/3f1e88a381f22d3effdd7e6630c445abe3553879(@typescript-eslint/parser@8.77.0(@typescript/typescript6@6.0.2)(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.1.2))(jiti@2.7.0)(supports-color@8.1.1)':
     dependencies:
       '@eslint/js': 10.0.1(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))
       '@tsconfig/strictest': 2.0.9
