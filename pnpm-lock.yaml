@@ -190,7 +190,7 @@ importers:
     dependencies:
       agent-base:
         specifier: ^9.0.0
-        version: 9.0.0
+        version: 9.0.1
     devDependencies:
       '@3846masa/configs':
         specifier: github:3846masa/configs#3f1e88a381f22d3effdd7e6630c445abe3553879
@@ -241,8 +241,8 @@ importers:
         specifier: 16.3.2
         version: 16.3.2
       http-proxy-agent:
-        specifier: 9.1.0
-        version: 9.1.0(supports-color@8.1.1)
+        specifier: 9.1.1
+        version: 9.1.1(supports-color@8.1.1)
       needle:
         specifier: 3.5.0
         version: 3.5.0
@@ -1891,6 +1891,10 @@ packages:
     resolution: {integrity: sha512-TQf59BsZnytt8GdJKLPfUZ54g/iaUL2OWDSFCCvMOhsHduDQxO8xC4PNeyIkVcA5KwL2phPSv0douC0fgWzmnA==}
     engines: {node: '>= 20'}
 
+  agent-base@9.0.1:
+    resolution: {integrity: sha512-X+DyIGm74CngI4yfZLr3L5Ck5SoH2ItAXirT5iqP92UckAY4pCeTwRDTX+RclaCtO7WkTMP+OcHIHQ4qcDxPeA==}
+    engines: {node: '>= 20'}
+
   agentkeepalive@4.6.0:
     resolution: {integrity: sha512-kja8j7PjmncONqaTsB8fQ+wE2mSU2DJ9D4XKoJ5PFWIdRMa6SLSN1ff4mOr4jCbfRSsxR4keIiySJU0N9T5hIQ==}
     engines: {node: '>= 8.0.0'}
@@ -2591,6 +2595,10 @@ packages:
     resolution: {integrity: sha512-2NxoveTT58mjYT4n3RPTEfCZGLMbidoO8XEieXfpSYxu+PQJ1qpx4ypwH6N+uF9twBPIvRRgvkvW5HUTYWENig==}
     engines: {node: '>= 20'}
 
+  http-proxy-agent@9.1.1:
+    resolution: {integrity: sha512-8P1y4FT7Tu4IN+4xFiFS1tHsT5sT+jRL/RxFvNLc/Jj3fhLH195UOav5CwdzC9VGgOvjxa88yPbzrkmE+sQaAQ==}
+    engines: {node: '>= 20'}
+
   https-proxy-agent@5.0.1:
     resolution: {integrity: sha512-dFcAjpTQFgoLMzC2VwU+C/CbS7uRL0lWmxDITmqm7C+7F0Odmj6s9l6alZc6AELXhrnggM2CeWSXHGOdX2YtwA==}
     engines: {node: '>= 6'}
@@ -3106,6 +3114,15 @@ packages:
 
   proxy-agent-negotiate@1.1.0:
     resolution: {integrity: sha512-N8IBcM3UgCVzz2L2Lqv8DVntDnnC8/hiV4nEDUPkqq72TPUgYWjQc+bdZlBPZK9LzPAvOY//gAt0S0DApoOXWQ==}
+    engines: {node: '>= 20'}
+    peerDependencies:
+      kerberos: ^2.0.0
+    peerDependenciesMeta:
+      kerberos:
+        optional: true
+
+  proxy-agent-negotiate@1.1.1:
+    resolution: {integrity: sha512-fkaDmvPmDRIOfY4K0yL8fa/o+Cs1OtPN6TL9W/vRB69Ez5X4Mi3oqAMAv0ZgMRx/dEU3Jj2du5B40lodq14IKA==}
     engines: {node: '>= 20'}
     peerDependencies:
       kerberos: ^2.0.0
@@ -5121,6 +5138,8 @@ snapshots:
 
   agent-base@9.0.0: {}
 
+  agent-base@9.0.1: {}
+
   agentkeepalive@4.6.0:
     dependencies:
       humanize-ms: 1.2.1
@@ -5856,6 +5875,15 @@ snapshots:
       - kerberos
       - supports-color
 
+  http-proxy-agent@9.1.1(supports-color@8.1.1):
+    dependencies:
+      agent-base: 9.0.1
+      debug: 4.4.3(supports-color@8.1.1)
+      proxy-agent-negotiate: 1.1.1
+    transitivePeerDependencies:
+      - kerberos
+      - supports-color
+
   https-proxy-agent@5.0.1(supports-color@8.1.1):
     dependencies:
       agent-base: 6.0.2(supports-color@8.1.1)
@@ -6272,6 +6300,8 @@ snapshots:
   protocols@2.0.3: {}
 
   proxy-agent-negotiate@1.1.0: {}
+
+  proxy-agent-negotiate@1.1.1: {}
 
   proxy-agent@8.0.3(supports-color@8.1.1):
     dependencies:
