@@ -75,7 +75,7 @@
     "babel-plugin-transform-rewrite-imports": "1.5.4",
     "got": "16.3.2",
     "http-proxy-agent": "9.1.1",
-    "needle": "3.5.0",
+    "needle": "3.5.3",
     "node-fetch": "3.3.2",
     "proxy": "4.1.1",
     "release-it": "21.3.0",
