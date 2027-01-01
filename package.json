@@ -55,7 +55,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "agent-base": "^9.0.0"
+    "agent-base": "^9.0.1"
   },
   "devDependencies": {
     "@3846masa/configs": "github:3846masa/configs#e36ffab4cb2023a9bf82b1fef52e5978c54256e6",
