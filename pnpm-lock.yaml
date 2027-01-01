@@ -244,8 +244,8 @@ importers:
         specifier: 9.1.1
         version: 9.1.1(supports-color@8.1.1)
       needle:
-        specifier: 3.5.0
-        version: 3.5.0
+        specifier: 3.5.3
+        version: 3.5.3
       node-fetch:
         specifier: 3.3.2
         version: 3.3.2
@@ -2943,8 +2943,8 @@ packages:
   natural-compare@1.4.0:
     resolution: {integrity: sha512-OWND8ei3VtNC9h7V60qff3SVobHr996CTwgxubgyQYEpg290h9J0buyECNNJexkFm5sOajh5G116RYA1c8ZMSw==}
 
-  needle@3.5.0:
-    resolution: {integrity: sha512-jaQyPKKk2YokHrEg+vFDYxXIHTCBgiZwSHOoVx/8V3GIBS8/VN6NdVRmg8q1ERtPkMvmOvebsgga4sAj5hls/w==}
+  needle@3.5.3:
+    resolution: {integrity: sha512-aHxQ5ehJ67ueFdonykx0KXWAK8zwcammwy0oM1saxWT0amE8bptNTQ7EqOzZ/eBUH8KaBh480MnSTIWV4EaEcw==}
     engines: {node: '>= 4.4.x'}
     hasBin: true
 
@@ -6133,7 +6133,7 @@ snapshots:
 
   natural-compare@1.4.0: {}
 
-  needle@3.5.0:
+  needle@3.5.3:
     dependencies:
       iconv-lite: 0.6.3
       sax: 1.6.1
