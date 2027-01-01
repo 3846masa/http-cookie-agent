@@ -1,5 +1,11 @@
 # Changelog
 
+## [9.0.1](https://github.com/3846masa/http-cookie-agent/compare/v9.0.0...v9.0.1) (2027-01-01)
+
+### Bug Fixes
+
+* **npm:** update dependency agent-base to ^9.0.1 ([#1769](https://github.com/3846masa/http-cookie-agent/issues/1769)) ([0a48675](https://github.com/3846masa/http-cookie-agent/commit/0a486755cb0c0337360ec8b6594151ba0885b850))
+
 ## [9.0.0](https://github.com/3846masa/http-cookie-agent/compare/v8.0.1...v9.0.0) (2026-12-13)
 
 ### ⚠ BREAKING CHANGES
