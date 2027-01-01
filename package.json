@@ -77,7 +77,7 @@
     "http-proxy-agent": "9.1.1",
     "needle": "3.5.3",
     "node-fetch": "3.3.2",
-    "proxy": "4.1.1",
+    "proxy": "4.2.0",
     "release-it": "21.3.0",
     "rimraf": "6.1.7",
     "semver": "7.8.6",
