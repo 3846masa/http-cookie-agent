@@ -189,7 +189,7 @@ importers:
   .:
     dependencies:
       agent-base:
-        specifier: ^9.0.0
+        specifier: ^9.0.1
         version: 9.0.1
     devDependencies:
       '@3846masa/configs':
