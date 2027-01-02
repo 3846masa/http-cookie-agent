@@ -83,7 +83,7 @@
     "semver": "7.8.6",
     "superagent": "10.4.2",
     "tough-cookie": "6.1.1",
-    "typescript": "7.0.2",
+    "typescript": "7.1.2",
     "undici": "8.14.1",
     "undici__v6": "npm:undici@6.29.2",
     "undici__v7": "npm:undici@7.30.5",
