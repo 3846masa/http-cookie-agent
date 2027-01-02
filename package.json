@@ -58,7 +58,7 @@
     "agent-base": "^9.0.1"
   },
   "devDependencies": {
-    "@3846masa/configs": "github:3846masa/configs#e36ffab4cb2023a9bf82b1fef52e5978c54256e6",
+    "@3846masa/configs": "github:3846masa/configs#014fafe77e97be16dc8d5610882c9c9fcb14e4d0",
     "@babel/cli": "8.1.8",
     "@babel/core": "8.1.9",
     "@babel/preset-env": "8.1.5",
